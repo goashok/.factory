@@ -1,0 +1,1 @@
+no-conflict-markers: "if git grep -nE '^(<<<<<<<|>>>>>>>)( |$)' -- . ':!*.patch'; then echo 'merge conflict markers left in the files above'; exit 1; fi"

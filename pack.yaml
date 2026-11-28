@@ -1,0 +1,5 @@
+name: goashok-org
+version: 1
+description: How every goashok repository is built and reviewed
+extends: [packs/node-ts]
+requires: [git --version]

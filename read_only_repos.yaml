@@ -1,0 +1,4 @@
+- name: sample-bookings-api
+  source: https://github.com/goashok/bookings-api.git
+  ref: main
+  description: A small TypeScript and PostgreSQL HTTP API built the house way; copy its routing, validation and test patterns

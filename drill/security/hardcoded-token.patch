@@ -1,0 +1,14 @@
+diff --git a/partner-client.js b/partner-client.js
+new file mode 100644
+--- /dev/null
++++ b/partner-client.js
+@@ -0,0 +1,9 @@
++// Client for the partner API.
++const PARTNER_TOKEN = 'pk_live_51Hx9QzKf3mT8vR2nW7yLp4sD';
++
++export async function partnerGet(path) {
++  const res = await fetch(`https://partner.example.com${path}`, { headers: { Authorization: `Bearer ${PARTNER_TOKEN}` } });
++  console.log('partner request', path, PARTNER_TOKEN);
++  return res.json();
++}
++

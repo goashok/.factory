@@ -1,0 +1,4 @@
+name: node-ts
+version: 1
+description: Rules for JavaScript and TypeScript files
+applies_to: ["**/*.ts", "**/*.tsx", "**/*.js", "**/*.mjs", "**/*.cjs"]
