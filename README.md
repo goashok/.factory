@@ -15,5 +15,12 @@ marked `required`).
 | `read_only_repos.yaml` | `sample-bookings-api`, a small service built the house way, to read and copy from |
 | `packs/node-ts/` | Rules for JavaScript and TypeScript files only, which this pack extends |
 
+Other packs here are not part of the organisation's pack: a repository subscribes to the ones it
+needs, pinned in its own `.factory/packs.lock`.
+
+| Pack | For | Subscribe |
+| --- | --- | --- |
+| `packs/web-ui/` | Web front ends tested in a browser with Playwright, with screenshots for review | `factory packs add https://github.com/goashok/.factory --path packs/web-ui --ref main` |
+
 A change here changes what the agents do in every repository at once: review it as carefully as a
 change to the factory. Guide: `factory docs knowledge-packs`.

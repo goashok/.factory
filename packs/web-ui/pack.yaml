@@ -1,0 +1,4 @@
+name: web-ui
+version: 1
+description: Web front ends tested in a browser, with screenshots for the person who approves a change
+applies_to: ["**/*.tsx", "**/*.jsx", "**/*.vue", "**/*.svelte", "**/*.html", "**/*.css", "e2e/**", "tests/**", "playwright.config.*"]
